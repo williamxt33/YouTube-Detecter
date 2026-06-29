@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+venv/
+
+build/
+dist/
+
+.env
+secrets.json
+
+setting.json
+watch_data.json
+daily_watch_time.json
+times_remain.json
+analyze_cache.json
