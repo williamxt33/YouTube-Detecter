@@ -66,10 +66,7 @@ The settings lock emails a password through your Gmail, so you need to provide y
 
 1. Turn on **2-Step Verification** for the Gmail account you want to send from.
 2. Create a **Gmail App Password** (Google Account → Security → App passwords) — it's 16 characters.
-3. Copy the template and fill it in:
-   ```bash
-   copy secrets.example.json secrets.json
-   ```
+3. Create a file named `secrets.json` in the project folder yourself, using this structure, and fill in your own Gmail, app password, and recipient:
    ```json
    {
        "gmail_user": "your_sender_gmail@gmail.com",
